@@ -1,0 +1,155 @@
+[
+  {
+    "nome": "tela-visao",
+    "ok": true,
+    "largura": 1360,
+    "altura": 804,
+    "preto_pct": 0.02,
+    "escuro_pct": 0.02,
+    "brilho": 211.9
+  },
+  {
+    "nome": "tela-painel",
+    "ok": true,
+    "largura": 1360,
+    "altura": 804,
+    "preto_pct": 0.0,
+    "escuro_pct": 0.0,
+    "brilho": 208.7
+  },
+  {
+    "nome": "tela-agenda",
+    "ok": true,
+    "largura": 1360,
+    "altura": 804,
+    "preto_pct": 0.01,
+    "escuro_pct": 0.01,
+    "brilho": 213.6
+  },
+  {
+    "nome": "tela-os",
+    "ok": true,
+    "largura": 1360,
+    "altura": 804,
+    "preto_pct": 0.01,
+    "escuro_pct": 0.01,
+    "brilho": 211.8
+  },
+  {
+    "nome": "tela-vendas",
+    "ok": true,
+    "largura": 1360,
+    "altura": 804,
+    "preto_pct": 0.01,
+    "escuro_pct": 0.01,
+    "brilho": 207.1
+  },
+  {
+    "nome": "tela-clientes",
+    "ok": true,
+    "largura": 1360,
+    "altura": 804,
+    "preto_pct": 0.01,
+    "escuro_pct": 0.01,
+    "brilho": 212.1
+  },
+  {
+    "nome": "tela-veiculos",
+    "ok": true,
+    "largura": 1360,
+    "altura": 804,
+    "preto_pct": 0.01,
+    "escuro_pct": 0.01,
+    "brilho": 213.0
+  },
+  {
+    "nome": "tela-produtos",
+    "ok": true,
+    "largura": 1360,
+    "altura": 804,
+    "preto_pct": 0.03,
+    "escuro_pct": 0.03,
+    "brilho": 210.0
+  },
+  {
+    "nome": "tela-estoque",
+    "ok": true,
+    "largura": 1360,
+    "altura": 804,
+    "preto_pct": 0.03,
+    "escuro_pct": 0.03,
+    "brilho": 211.8
+  },
+  {
+    "nome": "tela-compras",
+    "ok": true,
+    "largura": 1360,
+    "altura": 804,
+    "preto_pct": 0.02,
+    "escuro_pct": 0.02,
+    "brilho": 211.7
+  },
+  {
+    "nome": "tela-financeiro",
+    "ok": true,
+    "largura": 1360,
+    "altura": 804,
+    "preto_pct": 0.18,
+    "escuro_pct": 0.18,
+    "brilho": 210.3
+  },
+  {
+    "nome": "tela-relatorios",
+    "ok": true,
+    "largura": 1360,
+    "altura": 804,
+    "preto_pct": 0.02,
+    "escuro_pct": 0.02,
+    "brilho": 212.3
+  },
+  {
+    "nome": "tela-marketplace",
+    "ok": true,
+    "largura": 1360,
+    "altura": 804,
+    "preto_pct": 0.06,
+    "escuro_pct": 0.06,
+    "brilho": 207.1
+  },
+  {
+    "nome": "tela-ia",
+    "ok": true,
+    "largura": 1360,
+    "altura": 804,
+    "preto_pct": 0.16,
+    "escuro_pct": 0.16,
+    "brilho": 211.4
+  },
+  {
+    "nome": "tela-auditoria",
+    "ok": true,
+    "largura": 1360,
+    "altura": 804,
+    "preto_pct": 0.02,
+    "escuro_pct": 0.02,
+    "brilho": 212.9
+  },
+  {
+    "nome": "tela-config",
+    "ok": true,
+    "largura": 1360,
+    "altura": 804,
+    "preto_pct": 0.05,
+    "escuro_pct": 0.05,
+    "brilho": 204.4
+  },
+  {
+    "nome": "dialogo-produto",
+    "ok": true,
+    "largura": 720,
+    "altura": 680,
+    "preto_pct": 0.17,
+    "escuro_pct": 0.17,
+    "brilho": 240.4
+  }
+]

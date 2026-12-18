@@ -1,0 +1,392 @@
+[
+  {
+    "nome": "tela-visao",
+    "ok": true,
+    "largura": 1536,
+    "altura": 793,
+    "preto_pct": 13.79,
+    "preto_conteudo_pct": 0.01,
+    "escuro_pct": 13.88,
+    "brilho": 209.3
+  },
+  {
+    "nome": "tela-painel",
+    "ok": true,
+    "largura": 1536,
+    "altura": 793,
+    "preto_pct": 13.79,
+    "preto_conteudo_pct": 0.0,
+    "escuro_pct": 13.88,
+    "brilho": 208.8
+  },
+  {
+    "nome": "tela-agenda",
+    "ok": true,
+    "largura": 1536,
+    "altura": 793,
+    "preto_pct": 13.85,
+    "preto_conteudo_pct": 0.0,
+    "escuro_pct": 13.93,
+    "brilho": 213.5
+  },
+  {
+    "nome": "tela-os",
+    "ok": true,
+    "largura": 1536,
+    "altura": 793,
+    "preto_pct": 13.81,
+    "preto_conteudo_pct": 0.01,
+    "escuro_pct": 13.89,
+    "brilho": 212.2
+  },
+  {
+    "nome": "tela-vendas",
+    "ok": true,
+    "largura": 1536,
+    "altura": 793,
+    "preto_pct": 13.8,
+    "preto_conteudo_pct": 0.01,
+    "escuro_pct": 13.88,
+    "brilho": 205.7
+  },
+  {
+    "nome": "tela-clientes",
+    "ok": true,
+    "largura": 1536,
+    "altura": 793,
+    "preto_pct": 13.78,
+    "preto_conteudo_pct": 0.0,
+    "escuro_pct": 13.87,
+    "brilho": 212.1
+  },
+  {
+    "nome": "tela-veiculos",
+    "ok": true,
+    "largura": 1536,
+    "altura": 793,
+    "preto_pct": 13.8,
+    "preto_conteudo_pct": 0.0,
+    "escuro_pct": 13.88,
+    "brilho": 211.4
+  },
+  {
+    "nome": "tela-produtos",
+    "ok": true,
+    "largura": 1536,
+    "altura": 793,
+    "preto_pct": 13.88,
+    "preto_conteudo_pct": 0.0,
+    "escuro_pct": 13.96,
+    "brilho": 208.2
+  },
+  {
+    "nome": "tela-estoque",
+    "ok": true,
+    "largura": 1536,
+    "altura": 793,
+    "preto_pct": 13.79,
+    "preto_conteudo_pct": 0.01,
+    "escuro_pct": 13.87,
+    "brilho": 209.8
+  },
+  {
+    "nome": "tela-compras",
+    "ok": true,
+    "largura": 1536,
+    "altura": 793,
+    "preto_pct": 13.85,
+    "preto_conteudo_pct": 0.0,
+    "escuro_pct": 13.93,
+    "brilho": 210.5
+  },
+  {
+    "nome": "tela-financeiro",
+    "ok": true,
+    "largura": 1536,
+    "altura": 793,
+    "preto_pct": 13.79,
+    "preto_conteudo_pct": 0.0,
+    "escuro_pct": 13.95,
+    "brilho": 209.1
+  },
+  {
+    "nome": "tela-relatorios",
+    "ok": true,
+    "largura": 1536,
+    "altura": 793,
+    "preto_pct": 13.8,
+    "preto_conteudo_pct": 0.0,
+    "escuro_pct": 13.89,
+    "brilho": 211.7
+  },
+  {
+    "nome": "tela-marketplace",
+    "ok": true,
+    "largura": 1536,
+    "altura": 793,
+    "preto_pct": 14.17,
+    "preto_conteudo_pct": 0.37,
+    "escuro_pct": 14.25,
+    "brilho": 206.4
+  },
+  {
+    "nome": "tela-ia",
+    "ok": true,
+    "largura": 1536,
+    "altura": 793,
+    "preto_pct": 13.79,
+    "preto_conteudo_pct": 0.0,
+    "escuro_pct": 13.87,
+    "brilho": 209.0
+  },
+  {
+    "nome": "tela-auditoria",
+    "ok": true,
+    "largura": 1536,
+    "altura": 793,
+    "preto_pct": 13.85,
+    "preto_conteudo_pct": 0.0,
+    "escuro_pct": 13.92,
+    "brilho": 213.0
+  },
+  {
+    "nome": "dialogo-produto",
+    "ok": true,
+    "largura": 720,
+    "altura": 680,
+    "preto_pct": 0.16,
+    "preto_conteudo_pct": 0.22,
+    "escuro_pct": 0.16,
+    "brilho": 235.7
+  },
+  {
+    "nome": "sobre",
+    "ok": true,
+    "largura": 680,
+    "altura": 640,
+    "preto_pct": 1.27,
+    "preto_conteudo_pct": 0.88,
+    "escuro_pct": 1.33,
+    "brilho": 245.3
+  },
+  {
+    "nome": "licenca",
+    "ok": true,
+    "largura": 860,
+    "altura": 560,
+    "preto_pct": 31.08,
+    "preto_conteudo_pct": 9.96,
+    "escuro_pct": 31.22,
+    "brilho": 166.3
+  },
+  {
+    "nome": "ajuda",
+    "ok": true,
+    "largura": 820,
+    "altura": 680,
+    "preto_pct": 0.22,
+    "preto_conteudo_pct": 0.29,
+    "escuro_pct": 0.22,
+    "brilho": 242.0
+  },
+  {
+    "nome": "config-empresa",
+    "ok": true,
+    "largura": 1536,
+    "altura": 793,
+    "preto_pct": 13.8,
+    "preto_conteudo_pct": 0.0,
+    "escuro_pct": 13.89,
+    "brilho": 204.6
+  },
+  {
+    "nome": "config-usuarios",
+    "ok": true,
+    "largura": 1536,
+    "altura": 793,
+    "preto_pct": 13.81,
+    "preto_conteudo_pct": 0.0,
+    "escuro_pct": 13.89,
+    "brilho": 210.8
+  },
+  {
+    "nome": "config-backup",
+    "ok": true,
+    "largura": 1536,
+    "altura": 793,
+    "preto_pct": 13.81,
+    "preto_conteudo_pct": 0.0,
+    "escuro_pct": 13.89,
+    "brilho": 208.8
+  },
+  {
+    "nome": "config-licenca",
+    "ok": true,
+    "largura": 1536,
+    "altura": 793,
+    "preto_pct": 13.8,
+    "preto_conteudo_pct": 0.0,
+    "escuro_pct": 13.89,
+    "brilho": 205.4
+  },
+  {
+    "nome": "config-atualizacao",
+    "ok": true,
+    "largura": 1536,
+    "altura": 793,
+    "preto_pct": 13.8,
+    "preto_conteudo_pct": 0.0,
+    "escuro_pct": 13.89,
+    "brilho": 205.8
+  },
+  {
+    "nome": "config-suporte",
+    "ok": true,
+    "largura": 1536,
+    "altura": 793,
+    "preto_pct": 13.8,
+    "preto_conteudo_pct": 0.0,
+    "escuro_pct": 13.89,
+    "brilho": 208.0
+  },
+  {
+    "nome": "config-ia",
+    "ok": true,
+    "largura": 1536,
+    "altura": 793,
+    "preto_pct": 13.8,
+    "preto_conteudo_pct": 0.0,
+    "escuro_pct": 13.89,
+    "brilho": 204.5
+  },
+  {
+    "nome": "config-demo",
+    "ok": true,
+    "largura": 1536,
+    "altura": 793,
+    "preto_pct": 13.8,
+    "preto_conteudo_pct": 0.0,
+    "escuro_pct": 13.89,
+    "brilho": 205.2
+  },
+  {
+    "nome": "os-passo-1",
+    "ok": true,
+    "largura": 1040,
+    "altura": 760,
+    "preto_pct": 0.0,
+    "preto_conteudo_pct": 0.0,
+    "escuro_pct": 0.0,
+    "brilho": 248.0
+  },
+  {
+    "nome": "os-passo-2",
+    "ok": true,
+    "largura": 1040,
+    "altura": 760,
+    "preto_pct": 0.0,
+    "preto_conteudo_pct": 0.0,
+    "escuro_pct": 0.0,
+    "brilho": 245.3
+  },
+  {
+    "nome": "os-passo-3",
+    "ok": true,
+    "largura": 1040,
+    "altura": 760,
+    "preto_pct": 0.16,
+    "preto_conteudo_pct": 0.0,
+    "escuro_pct": 0.16,
+    "brilho": 244.1
+  },
+  {
+    "nome": "os-passo-4",
+    "ok": true,
+    "largura": 1040,
+    "altura": 760,
+    "preto_pct": 0.01,
+    "preto_conteudo_pct": 0.01,
+    "escuro_pct": 0.01,
+    "brilho": 240.5
+  },
+  {
+    "nome": "os-passo-5",
+    "ok": true,
+    "largura": 1040,
+    "altura": 760,
+    "preto_pct": 0.02,
+    "preto_conteudo_pct": 0.0,
+    "escuro_pct": 0.02,
+    "brilho": 240.6
+  },
+  {
+    "nome": "os-passo-6",
+    "ok": true,
+    "largura": 1040,
+    "altura": 760,
+    "preto_pct": 0.01,
+    "preto_conteudo_pct": 0.02,
+    "escuro_pct": 0.01,
+    "brilho": 241.4
+  },
+  {
+    "nome": "entrada-login",
+    "ok": true,
+    "largura": 880,
+    "altura": 540,
+    "preto_pct": 32.2,
+    "preto_conteudo_pct": 10.98,
+    "escuro_pct": 32.46,
+    "brilho": 160.8
+  },
+  {
+    "nome": "assistente-1-empresa",
+    "ok": true,
+    "largura": 900,
+    "altura": 640,
+    "preto_pct": 27.01,
+    "preto_conteudo_pct": 5.37,
+    "escuro_pct": 27.3,
+    "brilho": 178.1
+  },
+  {
+    "nome": "assistente-2-dono",
+    "ok": true,
+    "largura": 900,
+    "altura": 640,
+    "preto_pct": 27.01,
+    "preto_conteudo_pct": 5.4,
+    "escuro_pct": 27.3,
+    "brilho": 178.7
+  },
+  {
+    "nome": "assistente-3-produtos",
+    "ok": true,
+    "largura": 900,
+    "altura": 640,
+    "preto_pct": 26.98,
+    "preto_conteudo_pct": 5.34,
+    "escuro_pct": 27.26,
+    "brilho": 177.0
+  },
+  {
+    "nome": "assistente-4-impressora",
+    "ok": true,
+    "largura": 900,
+    "altura": 640,
+    "preto_pct": 26.97,
+    "preto_conteudo_pct": 5.34,
+    "escuro_pct": 27.25,
+    "brilho": 180.3
+  },
+  {
+    "nome": "assistente-5-backup",
+    "ok": true,
+    "largura": 900,
+    "altura": 640,
+    "preto_pct": 26.98,
+    "preto_conteudo_pct": 5.34,
+    "escuro_pct": 27.25,
+    "brilho": 179.3
+  }
+]

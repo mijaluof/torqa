@@ -1,0 +1,157 @@
+﻿TORQA — v2.0.1
+==============
+
+O QUE É
+Torqa é o produto (nome de trabalho; conferir marca e domínio antes de vender).
+Sistema de gestão para oficinas mecânicas E autopeças, que roda no Windows sem
+internet. A marca da loja (nome, logotipo, cor de destaque e rodapé) é
+configurada em Configurações > Empresa e marca. A FMG Peças é só a primeira
+cliente; nada dela está fixo no código.
+
+NOVIDADES DA 2.0.1
+- Oficina AI removida do menu, telas, Configurações, atalhos e código; dados e
+  auditoria antigos ficam intactos no banco. A importação por planilha continua.
+- A−/A+ saiu da barra do topo e foi para Configurações > Aparência, junto com a
+  opção de Tela cheia (F11 liga e desliga em qualquer tela). "+ Novo" continua no topo.
+- CRUD completo com Novo, Editar e Excluir (confirmação e auditoria) em Clientes,
+  Veículos, Produtos, Fornecedores, Serviços (catálogo novo) e Agenda. Com
+  histórico o cadastro é desativado (cliente também é anonimizado); sem
+  histórico é apagado de verdade.
+- Financeiro: imprimir relatório do período e contas a pagar/receber com logo e
+  dados da loja (impressora ou PDF); "Marcar como recebido/pago" total ou parcial.
+- Balcão: valor recebido e desconto. Pagamento parcial com cliente selecionado
+  cria automaticamente a conta a receber do saldo (vence em 30 dias), visível
+  no Financeiro e na ficha do cliente. Cancelar a venda devolve estoque e
+  encerra a conta em aberto.
+- Cupom agora imprime ou salva em PDF com o cabeçalho da loja.
+- Planilhas: exportar CSV (;) ou XLSX em Produtos, Clientes, Veículos,
+  Fornecedores e Contas a pagar/receber; importar Produtos, Clientes e Veículos
+  com prévia (novos/atualizados/inválidos), mapeamento de colunas e sem apagar
+  nada; baixar modelo em branco.
+- Marketplace: ajuda em janela própria; checagem de pedidos a cada 2 minutos;
+  aviso de pedido novo com janela e som; Configurações > Marketplace imprime
+  automaticamente um comprovante do pedido (ou salva PDF).
+- Interface: assistente maior e centralizado, rótulos sem corte, logo Torqa
+  limpo sem caixa branca, ícones padronizados, Visão geral com quatro quadros
+  compactos (inclui últimas vendas de hoje e contas a vencer em 7 dias) e telas
+  de cadastro/financeiro mais organizadas.
+- Fiscal/NFC-e não foi alterado; aguarda o contador. Nenhuma publicação nem
+  chamada real ao Mercado Livre foi feita.
+
+NOVIDADES DA 2.0.0 (Torqa)
+- Nova identidade visual: preto, laranja #FF6A00 e branco, ícone e telas novas,
+  janela maximizada e layout que cabe em telas pequenas (125%/150%).
+- Menu lateral com ícones e grupos recolhíveis; Visão geral com cartões grandes
+  (OS, contas vencidas, caixa, estoque baixo) e ações rápidas.
+- Entrada com logotipo Torqa, nome e logotipo da loja; primeiro uso guiado em
+  5 telas (empresa, dono, importar produtos/demonstração, impressora, backup).
+- Atalhos visíveis e funcionando: F1 ajuda, F2 busca, F4 balcão, F6 OS, F7 IA,
+  Ctrl+N nova OS, Ctrl+B nova venda, Ctrl+P novo produto, Alt+← voltar.
+  Botões A− / A+ mudam o tamanho das letras.
+- Ordem de serviço simples em 6 passos (cliente, carro, problema, peças e
+  serviços, valor, concluir), com botão principal indicando o próximo passo.
+- Produtos com valor de compra, valor de venda, fornecedor e DATA DA COMPRA
+  (migração v5). Excluir produto = desativar sem apagar histórico; reativar em
+  "Mostrar desativados". Importação aceita "preço de venda" e "data da compra".
+- Balcão com leitor de código de barras em destaque, total grande e TROCO
+  grande no cupom.
+- Tabelas com linhas mais altas, cores alternadas e mensagem amigável quando
+  vazias; formulários com obrigatórios marcados e erro ao lado do campo.
+- Impressos (OS, orçamento, etiquetas) com logo, cores e rodapé da loja.
+- Marca configurável por cliente, tipo de negócio (oficina, autopeças ou os
+  dois), licença por computador com teste de 7 dias (renovação manual),
+  atualização segura com cópia antes de migrar e volta atrás, diagnóstico para
+  suporte sem dados do cliente.
+
+CORREÇÃO INCLUÍDA (1.5.0)
+- Janela preta/esticada em escala 125–150%: correção de DPI mantida.
+- Excluir OS concluída/entregue/cancelada (com permissão, confirmação e
+  auditoria; não desfaz estoque nem pagamento).
+
+NOVIDADES DA 1.5.0
+- Produto com data da compra e fornecedor visível, excluir/reativar seguro.
+- Ficha da OS simplificada em passos.
+
+COMO INSTALAR
+1. Execute Instalar_Torqa.exe (não pede administrador).
+2. Ele copia o Torqa.exe para %LOCALAPPDATA%\Oficina360 e cria atalhos no menu
+   Iniciar e na Área de Trabalho. Seus dados e backups existentes continuam lá.
+3. No primeiro acesso, siga o assistente de 5 passos. Você pode importar sua
+   planilha de produtos e carregar dados de demonstração removíveis.
+
+SEM INSTALAR
+Execute Torqa.exe direto desta pasta.
+
+ONDE FICAM OS DADOS
+%LOCALAPPDATA%\Oficina360\oficina360.db   (criptografado; mesmo caminho desde
+                                           as versões anteriores, de propósito)
+%LOCALAPPDATA%\Oficina360\backups\        (criptografados)
+%LOCALAPPDATA%\Oficina360\documentos\     (PDF/HTML da OS e das etiquetas)
+%LOCALAPPDATA%\Oficina360\licenca\        (licença e marcas do teste)
+
+O backup é feito automaticamente uma vez por dia ao abrir o programa.
+Para backup fora do PC: Configurações > Backup > Escolher pasta externa.
+Antes de cada migração de estrutura, é gravada uma cópia
+oficina360.db.antes_vN_de_vM ao lado do banco.
+
+BANCO PROTEGIDO — O QUE VOCÊ PRECISA SABER
+- O arquivo só abre neste computador. Trocar de PC ou reinstalar o Windows exige
+  o ID da máquina antiga (Configurações > Backup > Copiar ID).
+- Guarde o ID de cada instalação. Sem ele, o banco é irrecuperável.
+- O suporte abre o banco com o ID, usando a ferramenta vendedor/abrir_banco.py.
+- Versões antigas do programa não abrem um banco já migrado. Para voltar atrás,
+  use a cópia .antes_vN_de_vM e o executável anterior (ver docs/ATUALIZACAO.md).
+
+LICENÇA
+- Teste gratuito de 7 dias a partir da primeira instalação.
+- Depois, ative em Configurações > Licença ou em "Sobre o Torqa": cole o código
+  TRQ1... enviado pelo vendedor. A licença é presa a este computador.
+- Renovação manual: o vendedor emite um código novo. Não há cobrança automática.
+- O vendedor emite licenças com: vendedor/licencas_torqa.py (fora do instalador).
+
+ATALHOS
+F1 ajuda | F2 busca global | F4 balcão | F5 atualizar | F6 OS | F11 tela cheia
+Ctrl+N nova OS | Ctrl+B nova venda | Ctrl+P novo produto | Alt+← voltar
+A− / A+ e tela cheia: Configurações > Aparência | Enter confirma / Esc fecha
+
+PRIMEIROS PASSOS
+1. Configurações > Empresa e marca: nome, tipo de negócio, logo, cor, rodapé.
+2. Configurações > Usuários: crie os logins da equipe.
+3. Produtos: custo, venda, fornecedor, data da compra; importe CSV/Excel.
+4. Estoque: entrada na carga inicial. Compras: pedido e recebimento conferido.
+5. Balcão: abra o caixa e venda (leitor de código de barras em destaque).
+6. OS: seis passos simples; o botão do rodapé mostra o próximo passo.
+7. Configurações > Backup: escolha pasta externa e faça o primeiro backup.
+
+LIMITES DESTA VERSÃO
+- "Torqa" é nome de trabalho: falta checagem de marca/domínio e revisão jurídica
+  da minuta de privacidade/LGPD.
+- Licença offline tem limites conhecidos (relógio congelado dentro da tolerância,
+  apagar as três marcas de teste, sem revogação). Não há servidor nem cobrança.
+- O .exe não é assinado: o Windows pode pedir confirmação na primeira execução.
+- A Oficina AI foi removida na 2.0.1; dados e auditoria antigos continuam no banco.
+- Marketplace: só núcleo do Mercado Livre, sem credenciais reais; sem publicação
+  automática, webhook público, fiscal, portal do cliente ou PWA. Fiscal/NFC-e
+  aguarda o contador.
+- Impressos usam o driver da impressora instalado no Windows; sem impressora, use
+  Salvar PDF.
+
+TESTES
+Suíte automatizada: py -m pytest testes -q (resultado nas notas da versão).
+
+DOCUMENTAÇÃO (pasta docs)
+ARQUITETURA.md ......... decisões e regras de integridade
+AUDITORIA-UI.md ........ auditoria das telas (passo 1 do cronograma)
+CRONOGRAMA-UX-UI.md .... plano de 28 passos (fases A a E)
+NOTAS-VERSAO-2.0.1.md .. o que mudou na 2.0.1, testes e o que ficou de fora
+NOTAS-VERSAO-2.0.0.md .. novidades da 2.0.0
+LICENCIAMENTO.md ....... chave, teste, renovação e limites
+ATUALIZACAO.md ......... atualização segura e volta atrás
+AJUDA.md ............... guia rápido e atalhos
+APRESENTACAO.md / apresentacao.html ... pacote de venda
+POLITICA-PRIVACIDADE.md  minuta de LGPD para revisão jurídica
+ACESSO-REMOTO.md ....... acesso remoto para suporte
+CATALOGO-PADRAO.md ..... padrão de catálogo/importação
+IMPRESSAO.md ........... impressão de OS, orçamento e etiquetas
+ROADMAP.md ............. o que está entregue e o que falta
+capturas/ .............. telas antes (atual) e depois (v2.0.0 e v2.0.1)
